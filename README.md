@@ -93,13 +93,6 @@ DSA2-CA1/
 <img width="1498" height="1089" alt="image" src="https://github.com/user-attachments/assets/355dc18e-8b4a-4367-979c-92c998c1a845" />
 
 
-## Data Structures & Algorithms Used
-
-| Component | Data Structure / Algorithm | Reason |
-|-----------|---------------------------|--------|
-| *(e.g. storing data)* | *(e.g. tree / graph / hash map)* | *(why it was chosen)* |
-| *(e.g. searching / traversal)* | *(e.g. BFS / DFS / binary search)* | *(why it was chosen)* |
-| *(e.g. sorting)* | *(e.g. merge sort / heap sort)* | *(why it was chosen)* |
 
 ## Author
 
